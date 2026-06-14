@@ -1,0 +1,22 @@
+{
+  "name": "powd_rings",
+  "bucket": "layered",
+  "aspect": 1.6,
+  "max_iter": 420,
+  "escape_r": 1000000.0,
+  "view": {
+    "center": [
+      -1.3597028,
+      0.7904737
+    ],
+    "span": 0.32,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "ember",
+    "source": "trap_circ",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py powd_rings  (formula in gallery_specs.py)"
+}

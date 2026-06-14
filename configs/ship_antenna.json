@@ -1,0 +1,22 @@
+{
+  "name": "ship_antenna",
+  "bucket": "crystalline",
+  "aspect": 1.6,
+  "max_iter": 600,
+  "escape_r": 1000000.0,
+  "view": {
+    "center": [
+      -1.7522375,
+      -0.0231855
+    ],
+    "span": 0.0625,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "ember",
+    "source": "smooth",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py ship_antenna  (formula in gallery_specs.py)"
+}

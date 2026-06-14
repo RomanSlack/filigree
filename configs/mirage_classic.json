@@ -1,0 +1,22 @@
+{
+  "name": "mirage_classic",
+  "bucket": "veil",
+  "aspect": 1.6,
+  "max_iter": 420,
+  "escape_r": 1000000.0,
+  "view": {
+    "center": [
+      0.0,
+      0.0
+    ],
+    "span": 3.2,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "blue_gold",
+    "source": "trap_circ",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py mirage_classic  (formula in gallery_specs.py)"
+}

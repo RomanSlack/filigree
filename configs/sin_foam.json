@@ -1,0 +1,22 @@
+{
+  "name": "sin_foam",
+  "bucket": "foam",
+  "aspect": 1.6,
+  "max_iter": 240,
+  "escape_r": 50.0,
+  "view": {
+    "center": [
+      0.3664963,
+      0.7908192
+    ],
+    "span": 0.6,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "ice",
+    "source": "smooth",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py sin_foam  (formula in gallery_specs.py)"
+}

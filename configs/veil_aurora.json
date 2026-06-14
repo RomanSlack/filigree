@@ -1,0 +1,22 @@
+{
+  "name": "veil_aurora",
+  "bucket": "veil",
+  "aspect": 1.6,
+  "max_iter": 420,
+  "escape_r": 1000000.0,
+  "view": {
+    "center": [
+      0.5204473,
+      -0.2763146
+    ],
+    "span": 0.33333,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "aurora",
+    "source": "trap_circ",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py veil_aurora  (formula in gallery_specs.py)"
+}

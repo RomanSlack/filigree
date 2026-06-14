@@ -1,0 +1,22 @@
+{
+  "name": "veil_ember",
+  "bucket": "veil",
+  "aspect": 1.6,
+  "max_iter": 420,
+  "escape_r": 1000000.0,
+  "view": {
+    "center": [
+      -0.6678572,
+      -1.9017858
+    ],
+    "span": 0.3,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "ember",
+    "source": "trap_circ",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py veil_ember  (formula in gallery_specs.py)"
+}

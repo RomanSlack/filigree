@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+thumbs/
+sheets/
+studio_exports/
+log/
+# exploration scratch
+round*.py
+probe_*.py
+preview.py
+montage.py

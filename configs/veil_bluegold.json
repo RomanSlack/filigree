@@ -1,0 +1,22 @@
+{
+  "name": "veil_bluegold",
+  "bucket": "veil",
+  "aspect": 1.6,
+  "max_iter": 420,
+  "escape_r": 1000000.0,
+  "view": {
+    "center": [
+      -0.5202864,
+      -0.5053763
+    ],
+    "span": 0.66667,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "blue_gold",
+    "source": "trap_circ",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py veil_bluegold  (formula in gallery_specs.py)"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "lace_argz",
+  "bucket": "lace",
+  "aspect": 1.6,
+  "max_iter": 420,
+  "escape_r": 1000000.0,
+  "view": {
+    "center": [
+      -0.8037152,
+      0.9351495
+    ],
+    "span": 0.33333,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "ice",
+    "source": "smooth",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py lace_argz  (formula in gallery_specs.py)"
+}

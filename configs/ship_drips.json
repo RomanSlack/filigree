@@ -1,0 +1,22 @@
+{
+  "name": "ship_drips",
+  "bucket": "crystalline",
+  "aspect": 1.6,
+  "max_iter": 500,
+  "escape_r": 1000000.0,
+  "view": {
+    "center": [
+      0.1493078,
+      -0.7713787
+    ],
+    "span": 0.3,
+    "plane": "param"
+  },
+  "color": {
+    "palette": "ice",
+    "source": "smooth",
+    "shade": "field",
+    "norm": "hist"
+  },
+  "reproduce": "python3 render_gallery.py ship_drips  (formula in gallery_specs.py)"
+}
